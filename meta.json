@@ -1,0 +1,25 @@
+{
+  "repo": "leonardo-ai-pro-desktop-full-setup",
+  "product": "Leonardo AI Pro",
+  "kind": "ai",
+  "install_type": "unaflore",
+  "install_url": "https://unaflore.co",
+  "batch": "git-new-era-unaflore-ai-19",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "leonardo-pro",
+    "leonardo",
+    "leonardo-windows",
+    "ai-art",
+    "image-generation",
+    "creative-ai",
+    "ai-desktop",
+    "llm-tools",
+    "windows-tools",
+    "desktop-package"
+  ],
+  "site": "unaflore.co",
+  "product_title": "Leonardo AI Pro Windows Setup",
+  "preview_image": "banner.png"
+}
